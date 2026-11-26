@@ -1,0 +1,4 @@
+# Power BI temp/cache files
+*.pbix.bak
+.pbi/
+__pycache__/
