@@ -1,0 +1,64 @@
+{
+  "name": "Insight Night",
+  "dataColors": ["#338CED", "#E76624", "#00A888", "#D28E05", "#E24D8B", "#0AAC23", "#9887EF", "#EB6263"],
+  "background": "#0D1424",
+  "secondaryBackground": "#111A2E",
+  "foreground": "#DBE7F5",
+  "foregroundNeutralSecondary": "#8597B3",
+  "foregroundNeutralTertiary": "#5A6B88",
+  "backgroundLight": "#111A2E",
+  "backgroundNeutral": "#1D2A44",
+  "tableAccent": "#38D9F5",
+  "good": "#0AAC23",
+  "neutral": "#D28E05",
+  "bad": "#EB6263",
+  "maximum": "#38D9F5",
+  "center": "#2A3142",
+  "minimum": "#E76624",
+  "hyperlink": "#38D9F5",
+  "visitedHyperlink": "#9887EF",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#DBE7F5" },
+    "title": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#DBE7F5" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#DBE7F5" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#8597B3" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#0D1424" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#1D2A44" } }, "radius": 10 }],
+        "visualHeader": [{ "background": { "solid": { "color": "#0D1424" } }, "foreground": { "solid": { "color": "#8597B3" } } }],
+        "title": [{ "fontColor": { "solid": { "color": "#DBE7F5" } }, "fontSize": 12 }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#8597B3" } }, "titleColor": { "solid": { "color": "#8597B3" } }, "gridlineColor": { "solid": { "color": "#1A2640" } }, "showAxisTitle": false }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#8597B3" } }, "titleColor": { "solid": { "color": "#8597B3" } }, "gridlineColor": { "solid": { "color": "#1A2640" } }, "gridlineStyle": "solid" }],
+        "legend": [{ "labelColor": { "solid": { "color": "#8597B3" } }, "position": "Top" }],
+        "labels": [{ "color": { "solid": { "color": "#DBE7F5" } } }],
+        "dropShadow": [{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#070B16" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#070B16" } } }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "lineStyles": [{ "strokeWidth": 2, "showMarker": false }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [{ "fontColor": { "solid": { "color": "#DBE7F5" } }, "background": { "solid": { "color": "#111A2E" } } }],
+        "header": [{ "fontColor": { "solid": { "color": "#8597B3" } } }]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    }
+  }
+}
