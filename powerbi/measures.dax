@@ -1,0 +1,143 @@
+// =====================================================================
+// Measures for the Sri Lanka economy dashboard
+// Create a table to hold them: Modeling > New table >   _Measures = { BLANK() }
+// then add each measure below with Modeling > New measure (select _Measures first).
+// Table names match the CSVs in data/model (fact_indicator, dim_country, dim_indicator, dim_year).
+// =====================================================================
+
+
+// ---------- 1. Base ----------
+
+// One value per country-year. Uses AVERAGE so that a total row never adds
+// different countries' rates together. Blank unless exactly one indicator is in context,
+// because adding inflation to GDP would be meaningless.
+Value =
+IF (
+    HASONEVALUE ( dim_indicator[indicator_code] ),
+    AVERAGE ( fact_indicator[value] )
+)
+
+Sri Lanka value =
+CALCULATE ( [Value], dim_country[country_code] = "LKA" )
+
+Neighbour average =
+CALCULATE ( [Value], dim_country[role] = "Neighbour" )
+
+Gap vs neighbours =
+[Sri Lanka value] - [Neighbour average]
+
+
+// ---------- 2. Selected indicator (driven by a slicer on dim_indicator[indicator]) ----------
+
+Selected indicator =
+SELECTEDVALUE ( dim_indicator[indicator], "Choose one indicator" )
+
+Selected unit =
+SELECTEDVALUE ( dim_indicator[unit] )
+
+Latest year (Sri Lanka) =
+CALCULATE (
+    MAX ( fact_indicator[year] ),
+    dim_country[country_code] = "LKA",
+    REMOVEFILTERS ( dim_year )
+)
+
+Latest value (Sri Lanka) =
+VAR yr = [Latest year (Sri Lanka)]
+RETURN
+    CALCULATE ( [Sri Lanka value], REMOVEFILTERS ( dim_year ), dim_year[year] = yr )
+
+Value in 2021 (Sri Lanka) =
+CALCULATE ( [Sri Lanka value], REMOVEFILTERS ( dim_year ), dim_year[year] = 2021 )
+
+Change since 2021 =
+[Latest value (Sri Lanka)] - [Value in 2021 (Sri Lanka)]
+
+// The worst year depends on the indicator: highest inflation, but lowest growth.
+Worst year (Sri Lanka) =
+VAR lowerIsBetter = SELECTEDVALUE ( dim_indicator[better_when] ) = "lower"
+VAR yrs =
+    FILTER (
+        CALCULATETABLE (
+            ADDCOLUMNS ( VALUES ( dim_year[year] ), "@v", [Sri Lanka value] ),
+            REMOVEFILTERS ( dim_year )
+        ),
+        NOT ISBLANK ( [@v] )
+    )
+VAR worst =
+    IF ( lowerIsBetter, TOPN ( 1, yrs, [@v], DESC ), TOPN ( 1, yrs, [@v], ASC ) )
+RETURN
+    MAXX ( worst, dim_year[year] )
+
+Worst value (Sri Lanka) =
+VAR yr = [Worst year (Sri Lanka)]
+RETURN
+    CALCULATE ( [Sri Lanka value], REMOVEFILTERS ( dim_year ), dim_year[year] = yr )
+
+// 1 = best of the six countries for the year in context (direction depends on the indicator)
+Rank (1 = best) =
+VAR sign = IF ( SELECTEDVALUE ( dim_indicator[better_when] ) = "lower", -1, 1 )
+RETURN
+    IF (
+        HASONEVALUE ( dim_country[country_code] ) && NOT ISBLANK ( [Value] ),
+        RANKX (
+            FILTER ( ALL ( dim_country ), NOT ISBLANK ( [Value] ) ),
+            [Value] * sign,
+            ,
+            DESC,
+            DENSE
+        )
+    )
+
+
+// ---------- 3. Dynamic titles and text ----------
+
+Title trend =
+[Selected indicator] & " (" & [Selected unit] & "), 2000 to 2025"
+
+Title ranking =
+[Selected indicator] & " in " & SELECTEDVALUE ( dim_year[year], "the selected year" )
+    & " · 1 = best"
+
+Card note =
+"Latest: " & [Latest year (Sri Lanka)]
+    & " · worst: " & FORMAT ( [Worst value (Sri Lanka)], "#,0.0" ) & " in " & [Worst year (Sri Lanka)]
+
+
+// Colour for bar charts: Sri Lanka in the theme's first colour, neighbours in grey.
+// Use it in Bars > Colour > fx > Format style: Field value.
+Bar colour =
+IF ( SELECTEDVALUE ( dim_country[country_code] ) = "LKA", "#338CED", "#5A6B88" )
+
+
+// ---------- 4. Fixed KPIs for the overview page ----------
+// Each one picks Sri Lanka's latest year for that indicator, whatever the slicers say.
+
+GDP growth (latest) =
+VAR code = "NY.GDP.MKTP.KD.ZG"
+VAR yr = CALCULATE ( MAX ( fact_indicator[year] ), dim_indicator[indicator_code] = code, dim_country[country_code] = "LKA", REMOVEFILTERS ( dim_year ) )
+RETURN CALCULATE ( AVERAGE ( fact_indicator[value] ), dim_indicator[indicator_code] = code, dim_country[country_code] = "LKA", REMOVEFILTERS ( dim_year ), dim_year[year] = yr )
+
+Inflation (latest) =
+VAR code = "FP.CPI.TOTL.ZG"
+VAR yr = CALCULATE ( MAX ( fact_indicator[year] ), dim_indicator[indicator_code] = code, dim_country[country_code] = "LKA", REMOVEFILTERS ( dim_year ) )
+RETURN CALCULATE ( AVERAGE ( fact_indicator[value] ), dim_indicator[indicator_code] = code, dim_country[country_code] = "LKA", REMOVEFILTERS ( dim_year ), dim_year[year] = yr )
+
+Reserves in months (latest) =
+VAR code = "FI.RES.TOTL.MO"
+VAR yr = CALCULATE ( MAX ( fact_indicator[year] ), dim_indicator[indicator_code] = code, dim_country[country_code] = "LKA", REMOVEFILTERS ( dim_year ) )
+RETURN CALCULATE ( AVERAGE ( fact_indicator[value] ), dim_indicator[indicator_code] = code, dim_country[country_code] = "LKA", REMOVEFILTERS ( dim_year ), dim_year[year] = yr )
+
+Youth unemployment (latest) =
+VAR code = "SL.UEM.1524.ZS"
+VAR yr = CALCULATE ( MAX ( fact_indicator[year] ), dim_indicator[indicator_code] = code, dim_country[country_code] = "LKA", REMOVEFILTERS ( dim_year ) )
+RETURN CALCULATE ( AVERAGE ( fact_indicator[value] ), dim_indicator[indicator_code] = code, dim_country[country_code] = "LKA", REMOVEFILTERS ( dim_year ), dim_year[year] = yr )
+
+// How much value the rupee lost against the US dollar between 2021 and the latest year
+Rupee value lost since 2021 % =
+VAR code = "PA.NUS.FCRF"
+VAR r2021 = CALCULATE ( AVERAGE ( fact_indicator[value] ), dim_indicator[indicator_code] = code, dim_country[country_code] = "LKA", REMOVEFILTERS ( dim_year ), dim_year[year] = 2021 )
+VAR yr = CALCULATE ( MAX ( fact_indicator[year] ), dim_indicator[indicator_code] = code, dim_country[country_code] = "LKA", REMOVEFILTERS ( dim_year ) )
+VAR rLatest = CALCULATE ( AVERAGE ( fact_indicator[value] ), dim_indicator[indicator_code] = code, dim_country[country_code] = "LKA", REMOVEFILTERS ( dim_year ), dim_year[year] = yr )
+RETURN DIVIDE ( rLatest - r2021, rLatest )
+// Format this one as a percentage (Measure tools > Format > Percentage).
