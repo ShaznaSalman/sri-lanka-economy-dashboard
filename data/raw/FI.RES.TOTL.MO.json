@@ -1,0 +1,2508 @@
+[
+ {
+  "page": 1,
+  "pages": 1,
+  "per_page": 1000,
+  "total": 156,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2025",
+   "value": 3.91206738611618,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2024",
+   "value": 3.07374348965567,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2023",
+   "value": 3.35581218289289,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2022",
+   "value": 4.18907976493715,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2021",
+   "value": 6.29023985723134,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2020",
+   "value": 8.65813724626271,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2019",
+   "value": 5.85933450460047,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2018",
+   "value": 5.67626909607111,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2017",
+   "value": 6.76886499116675,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2016",
+   "value": 7.60387702099136,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2015",
+   "value": 6.8309139901541,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2014",
+   "value": 5.58168526462512,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2013",
+   "value": 4.90974781514543,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2012",
+   "value": 3.85125480802238,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2011",
+   "value": 2.78355229779505,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2010",
+   "value": 4.32087922221626,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2009",
+   "value": 5.0637313016922,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2008",
+   "value": 2.63271435761636,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2007",
+   "value": 3.04979272256787,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2006",
+   "value": 2.6135323040014,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2005",
+   "value": 2.1708623494519,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2004",
+   "value": 2.87524327591525,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2003",
+   "value": 2.7552144985094,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2002",
+   "value": 2.1882157411816,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2001",
+   "value": 1.56412229383146,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2000",
+   "value": 1.81568793543261,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2025",
+   "value": 7.85087469673437,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2024",
+   "value": 7.52136088188696,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2023",
+   "value": 7.97237314389747,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2022",
+   "value": 7.00951210544359,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2021",
+   "value": 9.84238574452327,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2020",
+   "value": 12.9323281065785,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2019",
+   "value": 8.27365940048396,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2018",
+   "value": 6.90105548512363,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2017",
+   "value": 8.16271866943628,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2016",
+   "value": 8.43013905768233,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2015",
+   "value": 8.00309182929654,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2014",
+   "value": 6.59913308020169,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2013",
+   "value": 6.02774649537523,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2012",
+   "value": 5.90371509588661,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2011",
+   "value": 6.18879010347658,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2010",
+   "value": 7.76063411026838,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2009",
+   "value": 9.7737111431445,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2008",
+   "value": 7.71425265694142,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2007",
+   "value": 11.1391919314526,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2006",
+   "value": 8.91992866511893,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2005",
+   "value": 8.51847317184615,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2004",
+   "value": 11.3051095119993,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2003",
+   "value": 12.2832820147208,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2002",
+   "value": 10.3730834871592,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2001",
+   "value": 7.45295243694094,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2000",
+   "value": 6.1214797944893,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2025",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2024",
+   "value": 2.86510891041574,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2023",
+   "value": 2.38312008892394,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2022",
+   "value": 1.06429793828172,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2021",
+   "value": 1.59499450325141,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2020",
+   "value": 3.28744685628802,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2019",
+   "value": 3.36492073802706,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2018",
+   "value": 2.81773247932962,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2017",
+   "value": 3.42413053355998,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2016",
+   "value": 2.79773151721733,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2015",
+   "value": 3.48457714580903,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2014",
+   "value": 3.92468380375977,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2013",
+   "value": 3.84760389405601,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2012",
+   "value": 3.68897815263595,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2011",
+   "value": 3.46079601554795,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2010",
+   "value": 5.34354431776971,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2009",
+   "value": 5.21548674233438,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2008",
+   "value": 1.85908918664799,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2007",
+   "value": 3.11009398828273,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2006",
+   "value": 2.75826396952475,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2005",
+   "value": 3.14335216125468,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2004",
+   "value": 2.79452832970532,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2003",
+   "value": 3.48962758206167,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2002",
+   "value": 2.76244828857588,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2001",
+   "value": 2.17164791078699,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2000",
+   "value": 1.58714434823301,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2025",
+   "value": 1.93387168959155,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2024",
+   "value": 1.30532172235527,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2023",
+   "value": 1.22268411034082,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2022",
+   "value": 1.7561190597792,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2021",
+   "value": 2.39926419178858,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2020",
+   "value": 4.26800654955113,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2019",
+   "value": 1.94023487520687,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2018",
+   "value": 1.852367717125,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2017",
+   "value": 1.81237537862056,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2016",
+   "value": 1.5734155106328,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2015",
+   "value": 2.17458725383259,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2014",
+   "value": 2.36806725354456,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2013",
+   "value": 1.59704253211411,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2012",
+   "value": 1.50822865704089,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2011",
+   "value": 1.54809073830575,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2010",
+   "value": 2.09173932917729,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2009",
+   "value": 1.78120321837396,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2008",
+   "value": 1.21261954149269,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2007",
+   "value": 1.90471655744557,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2006",
+   "value": 2.51952124148016,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2005",
+   "value": 2.45642035919182,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2004",
+   "value": 3.18463299880823,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2003",
+   "value": 3.30454720951154,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2002",
+   "value": 3.21533928192046,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2001",
+   "value": 2.22712393718189,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2000",
+   "value": 2.99522829229958,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2025",
+   "value": 15.5192743908397,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2024",
+   "value": 12.971142055714,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2023",
+   "value": 10.4169326092974,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2022",
+   "value": 7.11844228100776,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2021",
+   "value": 6.7229827208626,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2020",
+   "value": 12.4797850993123,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2019",
+   "value": 7.45868343240893,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2018",
+   "value": 6.61464333893594,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2017",
+   "value": 9.35380252386612,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2016",
+   "value": 10.2885647962682,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2015",
+   "value": 12.5337607363716,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2014",
+   "value": 8.43501141324674,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2013",
+   "value": 8.56836277441353,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2012",
+   "value": 7.6089263430932,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2011",
+   "value": 6.74453820987915,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2010",
+   "value": 6.01052214363673,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2009",
+   "value": 6.56536255889741,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2008",
+   "value": 6.61958299342483,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2007",
+   "value": 6.45735169197997,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2006",
+   "value": 7.6654984711656,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2005",
+   "value": 6.70143423450659,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2004",
+   "value": 7.73890770780442,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2003",
+   "value": 7.71309551906271,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2002",
+   "value": 7.40748968632564,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2001",
+   "value": 7.36659055227123,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2000",
+   "value": 6.49127474402048,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2025",
+   "value": 3.75530612459722,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2024",
+   "value": 2.84569889190225,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2023",
+   "value": 2.50011507119077,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2022",
+   "value": 1.44062158684771,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2021",
+   "value": 3.35726367831546,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2020",
+   "value": 3.86890803903158,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2019",
+   "value": 3.08190201214362,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2018",
+   "value": 1.9052305254249,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2017",
+   "value": 3.14740277594098,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2016",
+   "value": 4.59066972648983,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2015",
+   "value": 4.4278413083591,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2014",
+   "value": 3.06826560863816,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2013",
+   "value": 1.71197854264599,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2012",
+   "value": 3.10654658664887,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2011",
+   "value": 4.15696352930239,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2010",
+   "value": 4.71850424926721,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2009",
+   "value": 4.1468992795904,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2008",
+   "value": 2.02131984108012,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2007",
+   "value": 4.44077791912762,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2006",
+   "value": 3.95263736700649,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2005",
+   "value": 4.10846536969122,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2004",
+   "value": 5.23027871845456,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2003",
+   "value": 8.04969107732449,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2002",
+   "value": 7.04603670076939,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2001",
+   "value": 3.57949112885883,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "FI.RES.TOTL.MO",
+    "value": "Total reserves in months of imports"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2000",
+   "value": 1.74390829203355,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

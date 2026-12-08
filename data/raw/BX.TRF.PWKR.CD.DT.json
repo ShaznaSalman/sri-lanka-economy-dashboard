@@ -1,0 +1,2508 @@
+[
+ {
+  "page": 1,
+  "pages": 1,
+  "per_page": 1000,
+  "total": 156,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2025",
+   "value": 33879048131.6068,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2024",
+   "value": 27524564108.9817,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2023",
+   "value": 22070041063.2115,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2022",
+   "value": 21505473781.2512,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2021",
+   "value": 22205503377.1199,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2020",
+   "value": 21751646479.1934,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2019",
+   "value": 18363859531.2811,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2018",
+   "value": 15566241930.3078,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2017",
+   "value": 13501933032.7096,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2016",
+   "value": 13574285886.2472,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2015",
+   "value": 15295536094.8351,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2014",
+   "value": 14987531478.7427,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2013",
+   "value": 13866954019.3967,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2012",
+   "value": 14119627033.9853,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2011",
+   "value": 12071073184.1575,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2010",
+   "value": 10850211617.3056,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2009",
+   "value": 10520653005.6388,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2008",
+   "value": 8940611606.37692,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2007",
+   "value": 6562316321.90849,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2006",
+   "value": 5427515428.7338,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2005",
+   "value": 4314502845.76467,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2004",
+   "value": 3583817227.52373,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2003",
+   "value": 3191664732.05594,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2002",
+   "value": 2858057770.42652,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2001",
+   "value": 2104551469.14176,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2000",
+   "value": 1967528858.46792,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2025",
+   "value": 150711596171.493,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2024",
+   "value": 137674533895.686,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2023",
+   "value": 119526055008.101,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2022",
+   "value": 111221774722.087,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2021",
+   "value": 89375152217.5657,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2020",
+   "value": 83149172934.1043,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2019",
+   "value": 83332078002.3031,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2018",
+   "value": 78790170928.6742,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2017",
+   "value": 68967175499.8664,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2016",
+   "value": 62744364089.9511,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2015",
+   "value": 68909693352.835,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2014",
+   "value": 70388642796.547,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2013",
+   "value": 69970360846.7858,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2012",
+   "value": 68820517837.6535,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2011",
+   "value": 62499075444.7366,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2010",
+   "value": 53479960083.2432,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2009",
+   "value": 49203912008.5506,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2008",
+   "value": 49977276916.3209,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2007",
+   "value": 37216755275.2502,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2006",
+   "value": 28333642279.8541,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2005",
+   "value": 22125089480.4982,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2004",
+   "value": 18750377106.6241,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2003",
+   "value": 20999150983.0332,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2002",
+   "value": 15735736285.9137,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2001",
+   "value": 14273018777.5311,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2000",
+   "value": 12883465957.0616,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2025",
+   "value": 8305632652.79452,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2024",
+   "value": 6721617581.91647,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2023",
+   "value": 6022594532.62525,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2022",
+   "value": 3819373806.84977,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2021",
+   "value": 5521864470.5955,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2020",
+   "value": 7140414362.13216,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2019",
+   "value": 6748702044.3482,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2018",
+   "value": 7043039552.3926,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2017",
+   "value": 7190296015.03347,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2016",
+   "value": 7261851525.12139,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2015",
+   "value": 6999731474.7887,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2014",
+   "value": 7036326550.64495,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2013",
+   "value": 6422186627.14356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2012",
+   "value": 5999552324.37494,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2011",
+   "value": 5153010000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2010",
+   "value": 4123130000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2009",
+   "value": 3336700000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2008",
+   "value": 2924500000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2007",
+   "value": 2507300000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2006",
+   "value": 2166770000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2005",
+   "value": 1975536000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2004",
+   "value": 1573780000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2003",
+   "value": 1423470000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2002",
+   "value": 1296070000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2001",
+   "value": 1169810000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2000",
+   "value": 1154285558.8842,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2025",
+   "value": 5934922.06684932,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2024",
+   "value": 5652306.73033269,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2023",
+   "value": 5383149.26698351,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2022",
+   "value": 5126808.82569858,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2021",
+   "value": 4882675.07209389,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2020",
+   "value": 4650166.73532751,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2019",
+   "value": 4428730.22412144,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2018",
+   "value": 4217838.30868709,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2017",
+   "value": 4016988.86541627,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2016",
+   "value": 3825703.68134883,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2015",
+   "value": 3643527.31557031,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2014",
+   "value": 3470026.01482887,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2013",
+   "value": 3304786.6807894,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2012",
+   "value": 3147415.8864661,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2011",
+   "value": 2997538.93949152,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2010",
+   "value": 3159198.48033898,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2009",
+   "value": 4510691.34711864,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2008",
+   "value": 6265651.33265537,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2007",
+   "value": 7934160.76054405,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2006",
+   "value": 2800000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2005",
+   "value": 2257250,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2004",
+   "value": 2900092.28,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2003",
+   "value": 2012192.12,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2002",
+   "value": 2012192.12,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2001",
+   "value": 1823118.75,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2000",
+   "value": 2196854.87,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2025",
+   "value": 14698762231.3284,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2024",
+   "value": 11254463372.2778,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2023",
+   "value": 10764412527.5866,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2022",
+   "value": 9411659366.20949,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2021",
+   "value": 8225960574.66119,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2020",
+   "value": 8107744661.56321,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2019",
+   "value": 8244465869.48491,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2018",
+   "value": 8286629516.15211,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2017",
+   "value": 6928133767.08804,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2016",
+   "value": 6611838543.93663,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2015",
+   "value": 6729935670.59213,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2014",
+   "value": 5888650154.82927,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2013",
+   "value": 5583702127.817,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2012",
+   "value": 4792506200.0437,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2011",
+   "value": 4216894009.62724,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2010",
+   "value": 3464092681.92056,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2009",
+   "value": 2983336877.15602,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2008",
+   "value": 2727140487.27791,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2007",
+   "value": 1733858518.1027,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2006",
+   "value": 1453231426.19465,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2005",
+   "value": 1211823252.50637,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2004",
+   "value": 822608955.211295,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2003",
+   "value": 771072126.453045,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2002",
+   "value": 678485891.975507,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2001",
+   "value": 146985151.867356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2000",
+   "value": 111498192.002855,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2025",
+   "value": 40478000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2024",
+   "value": 34914000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2023",
+   "value": 26558000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2022",
+   "value": 30176000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2021",
+   "value": 31312000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2020",
+   "value": 26089000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2019",
+   "value": 22252000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2018",
+   "value": 21193000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2017",
+   "value": 19856000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2016",
+   "value": 19819000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2015",
+   "value": 19306000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2014",
+   "value": 17244000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2013",
+   "value": 14629000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2012",
+   "value": 14007000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2011",
+   "value": 12263000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2010",
+   "value": 9690000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2009",
+   "value": 8717000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2008",
+   "value": 7039000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2007",
+   "value": 5998000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2006",
+   "value": 5121000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2005",
+   "value": 4280000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2004",
+   "value": 3945000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2003",
+   "value": 3964000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2002",
+   "value": 3554000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2001",
+   "value": 1461000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  },
+  {
+   "indicator": {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "value": "Personal remittances, received (current US$)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2000",
+   "value": 1075000000,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 0
+  }
+ ]
+]

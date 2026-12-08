@@ -1,0 +1,2508 @@
+[
+ {
+  "page": 1,
+  "pages": 1,
+  "per_page": 1000,
+  "total": 156,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2025",
+   "value": 11.1161085689856,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2024",
+   "value": 10.4611878291715,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2023",
+   "value": 13.1571638341204,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2022",
+   "value": 12.8822264348985,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2021",
+   "value": 10.6627789004134,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2020",
+   "value": 10.4427880616037,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2019",
+   "value": 13.0947573353039,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2018",
+   "value": 12.6747879443391,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2017",
+   "value": 12.8197468906003,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2016",
+   "value": 13.9212044814459,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2015",
+   "value": 17.3366737865485,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2014",
+   "value": 18.9896599950107,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2013",
+   "value": 19.5378741098798,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2012",
+   "value": 20.1615888640625,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2011",
+   "value": 19.9220749554939,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2010",
+   "value": 16.0241126856916,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2009",
+   "value": 16.9401329056133,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2008",
+   "value": 17.6588584820757,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2007",
+   "value": 16.9953348464905,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2006",
+   "value": 16.3534635652888,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2005",
+   "value": 14.3928418979283,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2004",
+   "value": 11.1465089461353,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2003",
+   "value": 11.4311486959413,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2002",
+   "value": 12.4099689322019,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2001",
+   "value": 13.3865592080649,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2000",
+   "value": 12.3442012279919,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2025",
+   "value": 22.2630410669804,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2024",
+   "value": 22.0639816354399,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2023",
+   "value": 22.354801966733,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2022",
+   "value": 24.0401716365956,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2021",
+   "value": 21.3991583305515,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2020",
+   "value": 18.6824769296756,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2019",
+   "value": 18.664264897257,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2018",
+   "value": 19.9278285988562,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2017",
+   "value": 18.7917648392982,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2016",
+   "value": 19.1582349105946,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2015",
+   "value": 19.8131891564045,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2014",
+   "value": 22.9679630081172,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2013",
+   "value": 25.430861300519,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2012",
+   "value": 24.534430661418,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2011",
+   "value": 24.5404113195713,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2010",
+   "value": 22.4009332487945,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2009",
+   "value": 20.4005193743564,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2008",
+   "value": 24.0973572601391,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2007",
+   "value": 20.7996997489032,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2006",
+   "value": 21.2679414221966,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2005",
+   "value": 19.6052466948335,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2004",
+   "value": 17.8591249630479,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2003",
+   "value": 14.9479138581734,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2002",
+   "value": 14.2643839243147,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2001",
+   "value": 12.5583796339108,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2000",
+   "value": 12.9972363113479,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2025",
+   "value": 18.9673796128721,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2024",
+   "value": 19.7559774138192,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2023",
+   "value": 20.5995283672112,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2022",
+   "value": 21.5595624612904,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2021",
+   "value": 16.9214215897796,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2020",
+   "value": 15.4576399170356,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2019",
+   "value": 21.8235309246323,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2018",
+   "value": 21.4462486145463,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2017",
+   "value": 20.2242000359935,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2016",
+   "value": 19.824036042668,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2015",
+   "value": 19.893383820467,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2014",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2013",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2012",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2011",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2010",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2009",
+   "value": 21.328366243783,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2008",
+   "value": 24.8414870988205,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2007",
+   "value": 29.1149996870361,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2006",
+   "value": 30.1285270937972,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2005",
+   "value": 32.3368729874893,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2004",
+   "value": 35.3309027324412,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2003",
+   "value": 34.6535028324228,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2002",
+   "value": 34.9133301978336,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2001",
+   "value": 37.3311884768914,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2000",
+   "value": 39.015700886425,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2025",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2024",
+   "value": 78.214216540835,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2023",
+   "value": 74.0437692661116,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2022",
+   "value": 82.6708555603035,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2021",
+   "value": 76.0989851624572,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2020",
+   "value": 48.2411996300086,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2019",
+   "value": 65.5134179400092,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2018",
+   "value": 66.4483006480268,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2017",
+   "value": 69.0594484485378,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2016",
+   "value": 71.6136331301194,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2015",
+   "value": 76.4277887724561,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2014",
+   "value": 91.2941274036136,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2013",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2012",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2011",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2010",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2009",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2008",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2007",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2006",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2005",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2004",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2003",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2002",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2001",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2000",
+   "value": null,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2025",
+   "value": 8.82763359925247,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2024",
+   "value": 7.55423347172655,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2023",
+   "value": 7.00596728086136,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2022",
+   "value": 6.7023908652401,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2021",
+   "value": 5.11917148482606,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2020",
+   "value": 6.80529835537229,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2019",
+   "value": 7.77993647445109,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2018",
+   "value": 7.81564102219889,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2017",
+   "value": 7.8121886555374,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2016",
+   "value": 8.17957803966234,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2015",
+   "value": 10.2145885930146,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2014",
+   "value": 10.124042118155,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2013",
+   "value": 9.2946586776145,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2012",
+   "value": 8.75029128721577,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2011",
+   "value": 7.80613567968357,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2010",
+   "value": 9.58253617198229,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2009",
+   "value": 12.4193541858921,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2008",
+   "value": 12.7758202580003,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2007",
+   "value": 12.8556648764061,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2006",
+   "value": 13.4465909577363,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2005",
+   "value": 14.5836867929394,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2004",
+   "value": 16.6826952635217,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2003",
+   "value": 15.6998644945158,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2002",
+   "value": 17.7371295242283,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2001",
+   "value": 22.5607737189466,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2000",
+   "value": 23.2840037102623,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2025",
+   "value": 9.98520671042165,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2024",
+   "value": 10.3855031331012,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2023",
+   "value": 10.4939587511564,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2022",
+   "value": 10.5405902721041,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2021",
+   "value": 9.05159988878188,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2020",
+   "value": 9.29855944234725,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2019",
+   "value": 9.3908635386027,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2018",
+   "value": 8.58179960556073,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2017",
+   "value": 8.22161134395559,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2016",
+   "value": 8.73671639116568,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2015",
+   "value": 9.97457095124036,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2014",
+   "value": 11.1949717426146,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2013",
+   "value": 12.1774992040696,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2012",
+   "value": 11.8739641473238,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2011",
+   "value": 13.4825548617217,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2010",
+   "value": 12.6372245592948,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2009",
+   "value": 12.3909882054304,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2008",
+   "value": 11.87581528062,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2007",
+   "value": 11.6250765592664,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2006",
+   "value": 12.5489466265472,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2005",
+   "value": 12.2518417522088,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2004",
+   "value": 11.422970350187,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2003",
+   "value": 12.1646439105383,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2002",
+   "value": 11.2629668954049,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2001",
+   "value": 10.6261723730627,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "NE.EXP.GNFS.ZS",
+    "value": "Exports of goods and services (% of GDP)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2000",
+   "value": 9.62962571560589,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ]
+]

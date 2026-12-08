@@ -1,0 +1,2508 @@
+[
+ {
+  "page": 1,
+  "pages": 1,
+  "per_page": 1000,
+  "total": 156,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2025",
+   "value": 9.385,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2024",
+   "value": 9.097,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2023",
+   "value": 7.905,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2022",
+   "value": 10.985,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2021",
+   "value": 12.72,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2020",
+   "value": 13.473,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2019",
+   "value": 11.742,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2018",
+   "value": 11.907,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2017",
+   "value": 12.101,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2016",
+   "value": 10.956,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2015",
+   "value": 10.561,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2014",
+   "value": 10.122,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2013",
+   "value": 9.674,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2012",
+   "value": 8.538,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2011",
+   "value": 7.429,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2010",
+   "value": 6.289,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2009",
+   "value": 9.557,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2008",
+   "value": 8.795,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2007",
+   "value": 8.022,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2006",
+   "value": 7.255,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2005",
+   "value": 8.79,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2004",
+   "value": 7.758,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2003",
+   "value": 6.606,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2002",
+   "value": 7.782,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2001",
+   "value": 8.821,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "BD",
+    "value": "Bangladesh"
+   },
+   "countryiso3code": "BGD",
+   "date": "2000",
+   "value": 9.744,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2025",
+   "value": 16.022,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2024",
+   "value": 15.746,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2023",
+   "value": 15.595,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2022",
+   "value": 17.732,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2021",
+   "value": 20.824,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2020",
+   "value": 24.666,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2019",
+   "value": 22.947,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2018",
+   "value": 26.003,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2017",
+   "value": 25.591,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2016",
+   "value": 25.23,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2015",
+   "value": 24.959,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2014",
+   "value": 24.709,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2013",
+   "value": 24.473,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2012",
+   "value": 24.135,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2011",
+   "value": 23.641,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2010",
+   "value": 23.299,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2009",
+   "value": 22.862,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2008",
+   "value": 22.417,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2007",
+   "value": 21.863,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2006",
+   "value": 21.472,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2005",
+   "value": 21.117,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2004",
+   "value": 20.988,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2003",
+   "value": 20.855,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2002",
+   "value": 20.761,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2001",
+   "value": 20.422,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "IN",
+    "value": "India"
+   },
+   "countryiso3code": "IND",
+   "date": "2000",
+   "value": 20.198,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2025",
+   "value": 18.578,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2024",
+   "value": 19.062,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2023",
+   "value": 20.342,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2022",
+   "value": 21.732,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2021",
+   "value": 25.371,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2020",
+   "value": 25.449,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2019",
+   "value": 20.425,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2018",
+   "value": 20.496,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2017",
+   "value": 17.391,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2016",
+   "value": 20.07,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2015",
+   "value": 19.231,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2014",
+   "value": 18.781,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2013",
+   "value": 17.939,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2012",
+   "value": 16.795,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2011",
+   "value": 16.758,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2010",
+   "value": 18.684,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2009",
+   "value": 21.155,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2008",
+   "value": 18.731,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2007",
+   "value": 21.467,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2006",
+   "value": 22.121,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2005",
+   "value": 27.701,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2004",
+   "value": 28.302,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2003",
+   "value": 27.586,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2002",
+   "value": 28.545,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2001",
+   "value": 25.007,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "LK",
+    "value": "Sri Lanka"
+   },
+   "countryiso3code": "LKA",
+   "date": "2000",
+   "value": 23.791,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2025",
+   "value": 15.694,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2024",
+   "value": 14.809,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2023",
+   "value": 14.124,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2022",
+   "value": 14.27,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2021",
+   "value": 15.319,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2020",
+   "value": 16.149,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2019",
+   "value": 13.496,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2018",
+   "value": 14.024,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2017",
+   "value": 14.589,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2016",
+   "value": 15.126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2015",
+   "value": 16.833,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2014",
+   "value": 18.374,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2013",
+   "value": 19.636,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2012",
+   "value": 20.815,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2011",
+   "value": 22.11,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2010",
+   "value": 23.344,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2009",
+   "value": 24.656,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2008",
+   "value": 21.896,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2007",
+   "value": 19.866,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2006",
+   "value": 17.714,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2005",
+   "value": 15.6,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2004",
+   "value": 13.26,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2003",
+   "value": 11.118,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2002",
+   "value": 8.945,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2001",
+   "value": 6.704,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "MV",
+    "value": "Maldives"
+   },
+   "countryiso3code": "MDV",
+   "date": "2000",
+   "value": 4.403,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2025",
+   "value": 20.559,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2024",
+   "value": 20.638,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2023",
+   "value": 20.43,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2022",
+   "value": 20.607,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2021",
+   "value": 22.639,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2020",
+   "value": 24.072,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2019",
+   "value": 19.679,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2018",
+   "value": 19.604,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2017",
+   "value": 19.571,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2016",
+   "value": 19.548,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2015",
+   "value": 19.403,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2014",
+   "value": 19.348,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2013",
+   "value": 19.377,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2012",
+   "value": 19.306,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2011",
+   "value": 19.294,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2010",
+   "value": 19.207,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2009",
+   "value": 19.213,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2008",
+   "value": 19.202,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2007",
+   "value": 19.22,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2006",
+   "value": 19.126,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2005",
+   "value": 19.054,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2004",
+   "value": 19.097,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2003",
+   "value": 19.053,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2002",
+   "value": 18.955,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2001",
+   "value": 18.826,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "NP",
+    "value": "Nepal"
+   },
+   "countryiso3code": "NPL",
+   "date": "2000",
+   "value": 18.877,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2025",
+   "value": 9.594,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2024",
+   "value": 9.521,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2023",
+   "value": 9.423,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2022",
+   "value": 9.448,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2021",
+   "value": 11.053,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2020",
+   "value": 10.739,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2019",
+   "value": 9.599,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2018",
+   "value": 7.864,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2017",
+   "value": 6.519,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2016",
+   "value": 5.165,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2015",
+   "value": 6.682,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2014",
+   "value": 4.052,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2013",
+   "value": 5.98,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2012",
+   "value": 7.556,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2011",
+   "value": 1.719,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2010",
+   "value": 1.287,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2009",
+   "value": 1.08,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2008",
+   "value": 0.99,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2007",
+   "value": 0.82,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2006",
+   "value": 0.939,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2005",
+   "value": 0.938,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2004",
+   "value": 0.943,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2003",
+   "value": 0.948,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2002",
+   "value": 0.95,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2001",
+   "value": 0.958,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  },
+  {
+   "indicator": {
+    "id": "SL.UEM.1524.ZS",
+    "value": "Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)"
+   },
+   "country": {
+    "id": "PK",
+    "value": "Pakistan"
+   },
+   "countryiso3code": "PAK",
+   "date": "2000",
+   "value": 0.967,
+   "unit": "",
+   "obs_status": "",
+   "decimal": 1
+  }
+ ]
+]

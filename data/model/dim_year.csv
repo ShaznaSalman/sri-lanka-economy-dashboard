@@ -1,0 +1,27 @@
+year,period,is_crisis_year
+2000,1. Conflict years,False
+2001,1. Conflict years,False
+2002,1. Conflict years,False
+2003,1. Conflict years,False
+2004,1. Conflict years,False
+2005,1. Conflict years,False
+2006,1. Conflict years,False
+2007,1. Conflict years,False
+2008,1. Conflict years,False
+2009,2. Post-war growth,False
+2010,2. Post-war growth,False
+2011,2. Post-war growth,False
+2012,2. Post-war growth,False
+2013,2. Post-war growth,False
+2014,2. Post-war growth,False
+2015,2. Post-war growth,False
+2016,2. Post-war growth,False
+2017,2. Post-war growth,False
+2018,2. Post-war growth,False
+2019,3. Shocks: Easter attacks and COVID-19,False
+2020,3. Shocks: Easter attacks and COVID-19,False
+2021,3. Shocks: Easter attacks and COVID-19,False
+2022,4. Crisis and default,True
+2023,5. IMF programme and recovery,False
+2024,5. IMF programme and recovery,False
+2025,5. IMF programme and recovery,False

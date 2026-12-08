@@ -1,0 +1,12 @@
+indicator_code,indicator,unit,theme,format,better_when,latest_year_sri_lanka
+NY.GDP.MKTP.KD.ZG,GDP growth,% per year,Growth,0.0,higher,2025
+NY.GDP.PCAP.CD,GDP per capita,US$,Growth,"#,0",higher,2025
+FP.CPI.TOTL.ZG,Inflation,% per year,Prices,0.0,lower,2025
+PA.NUS.FCRF,Exchange rate,local currency per US$,Prices,"#,0.0",lower,2025
+FI.RES.TOTL.CD,Reserves,US$ billions,External,"#,0.0",higher,2024
+FI.RES.TOTL.MO,Reserves in months of imports,months,External,0.0,higher,2024
+BX.TRF.PWKR.CD.DT,Remittances received,US$ billions,External,"#,0.0",higher,2025
+DT.DOD.DECT.CD,External debt,US$ billions,External,"#,0.0",lower,2025
+NE.EXP.GNFS.ZS,Exports,% of GDP,External,0.0,higher,2025
+SL.UEM.TOTL.ZS,Unemployment,% of labour force,Jobs,0.0,lower,2025
+SL.UEM.1524.ZS,Youth unemployment,% of labour force aged 15-24,Jobs,0.0,lower,2025

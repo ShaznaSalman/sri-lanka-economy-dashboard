@@ -1,0 +1,3 @@
+World Bank, World Development Indicators. Licence: CC BY 4.0.
+Fetched 2026-12-08 with scripts/fetch_worldbank.py.
+US$ amounts are in billions (current US$). Unemployment figures are modelled ILO estimates.
